@@ -6,14 +6,17 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "start": "apify run"
   },
   "dependencies": {
     "@google/genai": "^1.30.0",
     "lucide-react": "^0.555.0",
     "react": "^19.2.0",
     "recharts": "^3.5.1",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "apify": "^1.1.1",
+    "node-fetch": "^3.3.1"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
